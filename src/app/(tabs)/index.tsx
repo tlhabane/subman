@@ -17,7 +17,7 @@ export default function App() {
                 Sign up
             </Link>
 
-            <Link href="/subscriptions/spotify" className="mt-4 rounded bg-primary text-white p-4">
+            <Link href="/src/app/subscriptions/spotify" className="mt-4 rounded bg-primary text-white p-4">
                 Spotify Subscription
             </Link>
             <Link href={{

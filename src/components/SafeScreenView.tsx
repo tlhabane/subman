@@ -6,6 +6,12 @@ const SafeAreaView = styled(RNSafeAreaView);
 
 interface Props extends NativeSafeAreaViewProps {}
 
-export const SafeScreenView: React.FC<Props> = ({ children }) =>     {
-    return <SafeAreaView className="flex-1 bg-background p-5">{children}</SafeAreaView>;
+export const SafeScreenView: React.FC<Props> = ({ children, className, ...rest }) =>     {
+    return (
+        <SafeAreaView
+            { ...rest }
+            className={`flex-1 bg-background p-5 ${className || ''}`}
+        >
+            {children}
+        </SafeAreaView>);
 }
