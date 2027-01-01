@@ -1,6 +1,10 @@
-import { Stack } from "expo-router";
+import { Stack, Redirect } from "expo-router";
 import "@/global.css";
 
+let isSignedIn = true;
 export default function RootLayout() {
-    return <Stack screenOptions={ { headerShown: false }} />;
+    if (!isSignedIn) {
+        return <Stack screenOptions={ { headerShown: false }} />;
+    }
+    return <Redirect href="/(tabs)"/>;
 }
