@@ -1,11 +1,12 @@
-import { View, Text } from 'react-native';
+import { Text } from 'react-native';
 import React from 'react';
+import { SafeScreenView } from "@/components/SafeScreenView";
 
 const Insights = () => {
   return (
-    <View className="flex-1 items-center justify-center">
+    <SafeScreenView>
       <Text>Insights</Text>
-    </View>
+    </SafeScreenView>
   );
 };
 
