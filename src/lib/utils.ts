@@ -1,4 +1,4 @@
-// import dayjs from "dayjs";
+import dayjs from "dayjs";
 
 export const formatCurrency = (value: number, currency = "USD"): string => {
     try {
@@ -13,11 +13,11 @@ export const formatCurrency = (value: number, currency = "USD"): string => {
     }
 };
 
-/*export const formatSubscriptionDateTime = (value?: string): string => {
+export const formatSubscriptionDateTime = (value?: string, format = "YYYY/MM/DD"): string => {
     if (!value) return "Not provided";
     const parsedDate = dayjs(value);
-    return parsedDate.isValid() ? parsedDate.format("MM/DD/YYYY") : "Not provided";
-};*/
+    return parsedDate.isValid() ? parsedDate.format(format) : "Not provided";
+};
 
 export const formatStatusLabel = (value?: string): string => {
     if (!value) return "Unknown";

@@ -56,6 +56,7 @@ export default function TabLayout() {
                  }}
               />
           ))}
+          <Tabs.Screen name="subscriptions/[id]" options={{ href: null }} />
       </Tabs>
   )
 }
